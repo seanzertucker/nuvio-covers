@@ -1,0 +1,97 @@
+{
+ "id": "app.nuvio-manager.top25-numbers",
+ "version": "0.1.0",
+ "name": "Top 25 (test)",
+ "description": "This week's films and series, one list for each place.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt",
+  "tmdb:"
+ ],
+ "catalogs": [
+  {
+   "id": "top25-movies",
+   "type": "movie",
+   "name": "Top 25 Movies",
+   "showInHome": false,
+   "extra": [
+    {
+     "name": "genre",
+     "isRequired": true,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "top25-series",
+   "type": "series",
+   "name": "Top 25 Series",
+   "showInHome": false,
+   "extra": [
+    {
+     "name": "genre",
+     "isRequired": true,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+     ]
+    }
+   ]
+  }
+ ]
+}
